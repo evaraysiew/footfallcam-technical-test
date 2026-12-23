@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+opencv-python
+onnxruntime
+matplotlib
